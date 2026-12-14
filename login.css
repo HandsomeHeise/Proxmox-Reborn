@@ -1,0 +1,94 @@
+/* Ornament and lighting sit behind PVE's native window. PVE owns all input. */
+body:has(> .x-window input[name="saveusername"]) > .x-mask {
+  opacity:1;
+  background:
+    radial-gradient(ellipse at 38% 50%,#44371c4a,transparent 46%),
+    repeating-radial-gradient(ellipse at 50% 50%,transparent 0 94px,#d1b5710b 95px,transparent 96px 118px),
+    #080908;
+}
+body:has(> .x-window input[name="saveusername"]) > .x-mask::before {
+  content:"";
+  position:absolute;
+  inset:50% auto auto 50%;
+  transform:translate(-50%,-50%);
+  width:816px;
+  height:390px;
+  border:1px solid #68532e;
+  border-radius:17px;
+  outline:1px solid #5b492378;
+  outline-offset:6px;
+  box-shadow:0 40px 130px #000b,inset 0 1px #eed7a014;
+  background:
+    url("../images/reborn-sigil.svg?v=1.0") 73px 58px / 172px 193px no-repeat,
+    linear-gradient(90deg,transparent 318px,#745e36 319px,transparent 320px),
+    radial-gradient(ellipse 195px 225px at 159px 153px,#76582344,transparent),
+    linear-gradient(110deg,#161613,#101110 38%,#151514 40%,#121212);
+}
+body:has(> .x-window input[name="saveusername"]) > .x-mask::after {
+  content:"REBORN";
+  position:absolute;
+  top:calc(50% + 73px);
+  left:calc(50% - 408px);
+  text-align:center;
+  width:320px;
+  color:#efd9a8;
+  font:normal 28px "Palatino Linotype",Georgia,serif;
+  letter-spacing:6px;
+}
+body > .x-window:has(input[name="saveusername"]) {
+  background:#141413;
+  border-color:transparent;
+  border-radius:8px;
+  box-shadow:0 0 0 16px #141413;
+}
+/* Ext may recenter the dialog after loading realms. Anchor it to the form half. */
+@media(min-width:891px) and (min-height:461px) {
+  body > .x-window:has(input[name="saveusername"]) {
+    left:calc(50% + 160px)!important;
+    transform:translateX(-50%);
+  }
+}
+body:has(> .x-window input[name="saveusername"]) > .x-css-shadow:has(+ .x-window input[name="saveusername"]) { opacity:0 }
+.x-window:has(input[name="saveusername"]) :is(.x-window-header,.x-window-body,.x-panel-body,.x-toolbar) {
+  background:#141413;
+  border-color:#141413;
+}
+.x-window:has(input[name="saveusername"]) :is(.x-form-item-label,.x-title-text,.x-form-trigger,.x-form-cb-label) { color:#e7dfd0 }
+.x-window:has(input[name="saveusername"]) .x-title-text { color:var(--rb-accent,#e2c47e); font:normal 17px/18px "Palatino Linotype",Georgia,serif }
+.x-window:has(input[name="saveusername"]) :is(.x-form-text,.x-form-trigger,.x-form-text-wrap) {
+  background-color:#0a0b0b;
+  color:#fbf6ea;
+}
+.x-window:has(input[name="saveusername"]) .x-form-trigger-wrap { border-color:#403d35; border-radius:4px }
+.x-window:has(input[name="saveusername"]) .x-form-trigger-wrap:focus-within { border-color:var(--rb-accent,#dfc380) }
+body.x-body .x-window:has(input[name="saveusername"]) .x-toolbar .x-btn { background:#e2c789; border-color:#f6dfa8; border-radius:5px }
+body.x-body .x-window:has(input[name="saveusername"]) .x-toolbar .x-btn .x-btn-inner { color:#19160e }
+@media(max-width:890px),(max-height:460px) {
+  body > .x-window:has(input[name="saveusername"]) { transform:none; border-color:#5a482a }
+  body:has(> .x-window input[name="saveusername"]) > .x-mask::before {
+    inset:calc(50% - 180px) auto auto 50%; width:78px; height:88px;
+    background:url("../images/reborn-sigil.svg?v=1.0") center / contain no-repeat;
+    box-shadow:none; border:0; outline:0;
+  }
+  body:has(> .x-window input[name="saveusername"]) > .x-mask::after { display:none }
+}
+@media(max-height:460px) {
+  body:has(> .x-window input[name="saveusername"]) > .x-mask::before { display:none }
+}
+@media(prefers-reduced-motion:no-preference) {
+  body:has(> .x-window input[name="saveusername"]) > .x-mask {
+    background-image:
+      radial-gradient(1.3px 1.3px at 19% 23%,#f4cd7da3,transparent),
+      radial-gradient(1.4px 1.4px at 63% 41%,#edcb7669,transparent),
+      radial-gradient(1px 1px at 77% 17%,#eac56c9c,transparent),
+      radial-gradient(ellipse at 38% 50%,#44371c4a,transparent 46%),
+      repeating-radial-gradient(ellipse at 50% 50%,transparent 0 94px,#d1b5710b 95px,transparent 96px 118px);
+    background-size:201px 179px,281px 241px,111px 143px,auto,auto;
+    animation:reborn-dust 40s linear infinite;
+  }
+}
+@media(min-width:891px) and (min-height:461px) and (prefers-reduced-motion:no-preference) {
+  body:has(> .x-window input[name="saveusername"]) > .x-mask::before { animation:reborn-float 5s ease-in-out infinite }
+}
+@keyframes reborn-float { 50% { background-position:73px 51px,0 0,0 0,0 0 } }
+@keyframes reborn-dust { to { background-position:0 -179px,0 -241px,0 -286px,0 0,0 0 } }

@@ -1,0 +1,48 @@
+/* Native PVE 9 components. Keep Ext's measured geometry and state indicators. */
+html:root {
+  --rb-surface:#141514;
+  --rb-rail:#0b0c0b;
+  --rb-line:#30312d;
+  --rb-bar:#1b1c19;
+  --rb-text:#eeeae2;
+  --rb-selected:color-mix(in srgb,var(--rb-accent,#dfc184) 17%,#121310);
+  --pwt-panel-background:var(--rb-surface);
+  --pwt-text-color:var(--rb-text);
+  --pwt-gauge-default:var(--rb-accent);
+  --pwt-gauge-back:#31312e;
+  --pwt-chart-primary:var(--rb-accent);
+  --pwt-chart-grid-stroke:#34352f;
+  color-scheme:dark;
+}
+html.x-viewport > body.x-body,body.x-body :is(.x-splitter,.x-border-layout-ct,.x-window-default,.x-tab-bar-default) {
+  background-color:var(--rb-rail);
+  color:var(--rb-text);
+}
+body.x-body { scrollbar-color:#484840 #121312 }
+body.x-body :is(.x-treelist-pve-nav,.x-treelist-item,.x-panel-body-default,.x-grid-empty,.x-grid-group-hd,.x-window-body-default,.x-window-ghost,.x-menu-body-default,.x-boundlist,.x-boundlist-item,.x-datepicker,.x-monthpicker) {
+  color:var(--rb-text); background-color:var(--rb-surface); border-color:var(--rb-line);
+}
+body.x-body :is(.x-panel-header-default,.x-toolbar,.x-column-header-default,.x-grid-header-ct,.x-window-header-default,.x-grid-cell-row-numberer,.x-form-trigger-default,.x-legend-container,.x-legend-item,.x-tip-default,.x-mask-msg,.x-progress-default,.x-message-box .x-window-body) {
+  background-color:var(--rb-bar); border-color:var(--rb-line); color:var(--rb-text);
+}
+body.x-body :is(.x-panel-header-title-default,.x-window-header-title-default,.x-title-text) { color:var(--rb-accent) }
+body.x-body :is(.x-window-default,.x-menu-default) { border-color:#5b5039; border-radius:7px; box-shadow:0 15px 44px #0008 }
+body.x-body .x-form-text-default { background-color:#0b0c0b; color:var(--rb-text) }
+body.x-body .x-form-trigger-wrap:not(.x-form-trigger-wrap-invalid) { border-color:#393934; border-radius:3px }
+body.x-body .x-form-trigger-wrap:not(.x-form-trigger-wrap-invalid):focus-within { border-color:var(--rb-accent) }
+body.x-body .x-grid-item:not(.proxmox-invalid-row,.proxmox-warning-row) { background-color:var(--rb-surface); color:var(--rb-text); border-color:#252621 }
+body.x-body .x-grid-item-alt:not(.proxmox-invalid-row,.proxmox-warning-row) { background-color:#101110 }
+body.x-body :is(.x-treelist-row-over,.x-menu-item-default.x-menu-item-active,.x-boundlist-item-over,.x-column-header-over,.x-column-header-open,.x-grid-item.x-grid-item-over:not(.proxmox-invalid-row,.proxmox-warning-row)) { background-color:#292924 }
+body.x-body :is(.x-treelist-item-selected>.x-treelist-row,.x-grid-item.x-grid-item-selected:not(.proxmox-invalid-row,.proxmox-warning-row),.x-boundlist-selected,.x-column-header-sort-ASC,.x-column-header-sort-DESC) {
+  background-color:var(--rb-selected); box-shadow:inset 2px 0 var(--rb-accent);
+}
+body.x-body :is(.x-grid-item,.x-treelist-item) :is(.qemu,.lxc)::after { background:var(--rb-surface); text-shadow:none }
+body.x-body :is(.x-grid-item-selected,.x-treelist-item-selected) :is(.qemu,.lxc)::after { background:var(--rb-selected) }
+body.x-body :is(.x-btn-default-small,.x-btn-default-toolbar-small,.x-tab-default) { background:#242521; border-color:#3a3b34; border-radius:4px }
+body.x-body :is(.x-btn-default-small,.x-btn-default-toolbar-small,.x-tab-default):is(.x-btn-over,.x-tab-over,.x-btn-focus,.x-tab-focus) { background:#38342a; border-color:#907649 }
+body.x-body :is(.x-btn-default-small,.x-btn.x-btn-pressed,.x-btn.x-btn-menu-active,.x-tab-default.x-tab.x-tab-active) { background:var(--rb-selected); border-color:#886e41 }
+body.x-body :is(.x-btn-default-small,.x-tab-active,.x-btn-pressed) :is(.x-tab-inner,.x-btn-inner,.x-btn-icon-el,.x-tab-icon-el) { color:var(--rb-accent) }
+body.x-body .x-progress:not(.critical,.warning) .x-progress-bar-default { background-color:#836835 }
+body.x-body .x-menu-header { background:var(--rb-selected) }
+body.x-body .x-mask { background-color:#06060699 }
+body.x-body .x-keyboard-mode .x-grid-item-focused .x-grid-cell-inner::before { border-color:var(--rb-accent) }

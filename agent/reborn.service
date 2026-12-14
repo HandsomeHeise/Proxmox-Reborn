@@ -1,0 +1,23 @@
+[Unit]
+Description=Reborn local hardware and homelab services
+Wants=network-online.target
+After=network-online.target pve-cluster.service pveproxy.service
+
+[Service]
+Type=notify
+TimeoutStartSec=20
+ExecStart=/usr/bin/python3 -B /opt/reborn/agent.py
+WorkingDirectory=/opt/reborn
+StateDirectory=reborn
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=10
+PrivateTmp=yes
+NoNewPrivileges=yes
+LimitCORE=0
+TasksMax=96
+MemoryMax=512M
+
+[Install]
+WantedBy=multi-user.target

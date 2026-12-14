@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 268">
+  <defs>
+    <linearGradient id="rim" x2=".4" y2="1">
+      <stop stop-color="#806336"/><stop offset=".32" stop-color="#f6e3af"/><stop offset=".58" stop-color="#99753c"/><stop offset=".86" stop-color="#f5db9a"/><stop offset="1" stop-color="#775a2e"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" x2="1" y2=".6">
+      <stop stop-color="#ccc6b0"/><stop offset=".18" stop-color="#756f62"/><stop offset=".6" stop-color="#363635"/><stop offset="1" stop-color="#706d62"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" x2="1" y2=".7">
+      <stop stop-color="#524f46"/><stop offset=".45" stop-color="#292927"/><stop offset=".88" stop-color="#101112"/><stop offset="1" stop-color="#34332d"/>
+    </linearGradient>
+    <linearGradient id="frame">
+      <stop stop-color="#151615"/><stop offset=".04" stop-color="#5a5953"/><stop offset=".12" stop-color="#252524"/><stop offset=".51" stop-color="#111212"/>
+      <stop offset=".9" stop-color="#262521"/><stop offset=".97" stop-color="#8f8570"/><stop offset="1" stop-color="#18191a"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f6d184" stop-opacity=".36"/><stop offset=".65" stop-color="#cf9939" stop-opacity=".105"/><stop offset="1" stop-color="#98804a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="shadow"><stop stop-color="#000"/><stop offset="1" stop-color="#040404" stop-opacity="0"/></radialGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="6" height="6">
+      <rect width="6" height="6" fill="#353531"/><circle cx="1" cy="1" r="1.9" fill="#080909"/><circle cx="4" cy="4" r="1.9" fill="#080909"/>
+    </pattern>
+    <g id="tray">
+      <rect width="19" height="33" rx="2" fill="#44433f" stroke="#010101"/>
+      <rect x="2" y="2" width="15" height="23" rx="1" fill="url(#mesh)"/>
+      <path d="M3 25V3H16M3 28H16" stroke="#8f8976" stroke-width=".8" fill="none"/>
+      <path d="M5 29H8" stroke="#7cf9c2" stroke-width="2"/>
+    </g>
+    <g id="arc" fill="none" stroke="url(#rim)">
+      <path d="M161 13C101 23 50 57 50 126S123 219 160 253" opacity=".8"/>
+      <path d="M140 25C91 37 65 75 65 124C65 183 122 223 160 235" stroke-width="2.5"/>
+      <path d="M65 64Q23 129 59 177M83 47C60 50 48 62 37 92C21 136 57 167 78 193" opacity=".55"/>
+      <path d="M41 103C29 118 36 134 47 143C42 134 37 123 41 103Z" fill="url(#rim)"/>
+      <path d="M19 129L30 126L24 118L30 130L23 139Z" fill="#eddaa1" stroke="none"/>
+      <path d="M10 128H50M90 208C67 203 44 175 43 153" opacity=".55"/>
+      <circle cx="51" cy="125" r="4" fill="#0f100f"/>
+      <path d="M71 69Q48 123 80 167Q56 123 71 69Z" fill="url(#rim)" stroke="none"/>
+    </g>
+  </defs>
+  <ellipse cx="160" cy="134" rx="161" ry="134" fill="url(#glow)"/>
+  <g opacity=".76">
+    <circle cx="160" cy="126" r="117" fill="none" stroke="#b09a65" stroke-width=".9" stroke-dasharray="1 6"/>
+    <use href="#arc"/><use href="#arc" transform="translate(320 0) scale(-1 1)"/>
+  </g>
+  <ellipse cx="161" cy="223" rx="129" ry="34" fill="url(#shadow)"/>
+  <path d="M82 220L151 191L245 211L172 246Z" fill="#10100f" stroke="url(#rim)" stroke-width="1.4"/>
+  <path d="M82 216L151 187L245 207L172 242Z" fill="#292827" stroke="url(#rim)"/>
+  <path d="M87 49L155 29L234 42L178 62Z" fill="url(#lid)" stroke="url(#rim)" stroke-width="1.4"/>
+  <path d="M177 61L235 42V198L177 229Z" fill="url(#side)" stroke="#514b3b"/>
+  <path d="M182 65L231 48V194L182 220Z" fill="none" stroke="#090a0a" stroke-width="2"/>
+  <path d="M185 70L228 54V191L185 213Z" fill="none" stroke="#a6a396" opacity=".32"/>
+  <path d="M194 118L203 114V143L194 147Z" fill="#0b0c0b"/>
+  <path d="M195 119L202 116V120L195 123Z" fill="#827453"/>
+  <g transform="matrix(1 .145 0 1 86 48)">
+    <rect width="93" height="169" rx="4" fill="url(#frame)" stroke="url(#rim)" stroke-width="1.4"/>
+    <rect x="6" y="4" width="81" height="161" rx="1.5" fill="#070808"/>
+    <rect x="8" y="6" width="77" height="15" rx="2" fill="#292b29"/>
+    <circle cx="16" cy="14" r="4.3" fill="#121514" stroke="#68e7bd" stroke-width="1.5"/>
+    <rect x="26" y="10" width="29" height="7.5" fill="#83d8da" rx="1"/>
+    <path d="M29 13H40M29 15H36M42 13H49" stroke="#203737"/>
+    <path d="M61 14H71M75 14H81" stroke="#a5a295" stroke-width="3"/>
+    <path d="M8 24H85V56H8Z" fill="#262727"/>
+    <path d="M9 34H84M9 45H84" stroke="#000" stroke-width="2"/>
+    <path d="M9 25H84M9 36H84M9 47H84" stroke="#50504e"/>
+    <path d="M76 30H82M76 41H82M76 52H82" stroke="#afad9c" stroke-width="1.5"/>
+    <rect x="8" y="59" width="77" height="32" fill="url(#mesh)"/>
+    <circle cx="46" cy="75" r="12" fill="#151514" stroke="#b4af98"/>
+    <text x="46" y="77.6" text-anchor="middle" fill="#e1dfd7" font-family="Arial,sans-serif" font-size="7.5" font-weight="bold">DELL</text>
+    <g transform="translate(8 94)">
+      <use href="#tray"/><use href="#tray" x="19.5"/><use href="#tray" x="39"/><use href="#tray" x="58.5"/>
+      <use href="#tray" y="34"/><use href="#tray" x="19.5" y="34"/><use href="#tray" x="39" y="34"/><use href="#tray" x="58.5" y="34"/>
+    </g>
+    <path d="M3 13V140M90 9V159" stroke="url(#rim)" stroke-width="1.4"/>
+  </g>
+  <path d="M160 246L165 252L160 260L155 252Z" fill="url(#rim)"/>
+</svg>
